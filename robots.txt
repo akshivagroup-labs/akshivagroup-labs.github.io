@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://akshivagroup.com/sitemap.xml

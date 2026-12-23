@@ -371,10 +371,105 @@
       box-shadow: 0 10px 24px rgba(0,0,0,0.28);
     }
 
+    .nav-cta { white-space: nowrap; flex-shrink: 0; }
+    .mobile-sticky-bar { display: none; }
+
     @media (max-width: 900px) {
       .hero-grid, .grid-3, .grid-2, .grid-4, .offer-box, .ftr-grid { grid-template-columns: 1fr; }
       .nav-links { display: none; }
       .hero-kpis { grid-template-columns: repeat(2, 1fr); }
+      .hero-mobile-visual {
+        max-width: 440px;
+        margin: 24px auto 0;
+        background: #060d18;
+      }
+    }
+
+    @media (max-width: 768px) {
+      html, body { overflow-x: hidden; }
+      body { padding-bottom: 72px; }
+      .container { padding: 0 16px; }
+      section { padding: 44px 0; }
+
+      /* Clean single-line mobile header */
+      .nav-inner { padding: 10px 0; gap: 10px; }
+      .nav-brand img { height: 34px; }
+      .nav-cta {
+        padding: 9px 13px;
+        font-size: 0.8rem;
+        border-radius: 7px;
+      }
+
+      /* Mobile Hero polish */
+      .hero { padding: 28px 0 38px; }
+      .hero h1 { font-size: 1.9rem; line-height: 1.14; margin-bottom: 10px; }
+      .hero-subline { font-size: 1.05rem; margin-bottom: 12px; }
+      .hero-lead { font-size: 0.95rem; text-align: left; margin-bottom: 20px; }
+
+      /* Full-width stacked touch-friendly CTAs */
+      .hero-ctas { flex-direction: column; gap: 10px; margin-bottom: 22px; }
+      .hero-ctas .btn { width: 100%; padding: 13px 16px; font-size: 0.94rem; }
+
+      /* Crisp 2-col KPI tiles */
+      .hero-kpis { gap: 10px; }
+      .hk { padding: 10px 12px; }
+      .hk .v { font-size: 1.05rem; }
+      .hk .l { font-size: 0.72rem; line-height: 1.35; }
+
+      /* Centered portrait hero visual */
+      .hero-mobile-visual {
+        max-width: 100%;
+        margin-top: 22px;
+        border-radius: 14px;
+      }
+
+      /* Left-align body copy on narrow screens to eliminate word-spacing rivers */
+      .panic-bar, .ward-body p, .card p, .callout-teal { text-align: left; }
+      .sec-title { font-size: 1.5rem; }
+      .sec-sub { font-size: 0.94rem; margin-bottom: 20px; }
+      .ward-card img { height: 195px; }
+
+      /* Offer box & tables */
+      .offer-box { padding: 24px 18px; gap: 20px; }
+      .offer-box .btn { width: 100%; }
+      .table-wrap { -webkit-overflow-scrolling: touch; }
+      th, td { padding: 9px 10px; font-size: 0.82rem; }
+
+      /* Footer spacing */
+      footer { padding: 36px 0 24px; }
+      .ftr-logo { height: 50px; }
+
+      /* Replace floating WhatsApp pill with sleek docked bottom bar (zero overlap!) */
+      .wa-float { display: none !important; }
+      .mobile-sticky-bar {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 120;
+        background: rgba(11, 25, 44, 0.97);
+        backdrop-filter: blur(10px);
+        border-top: 1px solid rgba(255,255,255,0.14);
+        padding: 10px 14px calc(10px + env(safe-area-inset-bottom, 0px));
+        box-shadow: 0 -8px 24px rgba(0,0,0,0.35);
+      }
+      .mobile-sticky-bar a {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 11px 10px;
+        border-radius: 8px;
+        font-weight: 700;
+        font-size: 0.88rem;
+        color: #ffffff;
+        text-align: center;
+        white-space: nowrap;
+      }
+      .msb-wa { background: #16a34a; }
+      .msb-call { background: var(--teal); }
     }
   </style>
 </head>
@@ -393,7 +488,7 @@
         <a href="#tco">10-Yr TCO</a>
         <a href="#offer">2026 Offer</a>
       </nav>
-      <a class="btn btn-teal" href="tel:+919848987822">Call +91 98489 87822</a>
+      <a class="btn btn-teal nav-cta" href="tel:+919848987822">Call +91 98489 87822</a>
     </div>
   </header>
 
@@ -422,7 +517,7 @@
         </div>
       </div>
       <div class="hero-mobile-visual">
-        <img src="assets/niragni15-hero-16x9.jpg" alt="Akshiva Energy NirAgni 15 AI-Embedded Immersion-Cooled Clinical Battery Pack with AI-Plug">
+        <img src="assets/niragni15-hero-portrait.jpg" alt="Akshiva Energy NirAgni 15 AI-Embedded Immersion-Cooled Clinical Battery Pack with AI-Plug">
       </div>
     </div>
   </section>
@@ -719,6 +814,11 @@
   </footer>
 
   <a class="wa-float" href="https://wa.me/919848987822?text=Hi%20Akshiva%20Energy%2C%20I%20would%20like%20to%20enquire%20about%20NirAgni%2015." target="_blank" rel="noopener">WhatsApp +91 98489 87822</a>
+
+  <div class="mobile-sticky-bar" aria-label="Quick Contact Actions">
+    <a class="msb-wa" href="https://wa.me/919848987822?text=Hi%20Akshiva%20Energy%2C%20I%20would%20like%20to%20enquire%20about%20NirAgni%2015." target="_blank" rel="noopener">WhatsApp Desk</a>
+    <a class="msb-call" href="tel:+919848987822">Call +91 98489 87822</a>
+  </div>
 
 </body>
 </html>

@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Akshiva Energy — NirAgni 15 | Immersion-Cooled Clinical BESS (Hyderabad, Telangana)</title>
+  <title>Akshiva Energy — NirAgni 15 | The World’s First AI-Embedded Clinical Battery Pack</title>
   <meta name="description" content="Akshiva Energy NirAgni 15: India's 15.36 kWh / 51.2 V DC dielectric immersion-cooled clinical BESS for hospitals, pathology labs, ICUs, and blood banks in Hyderabad & Telangana. Zero room AC required, ΔT ≤ 2 °C, ≤ 42/52 dBA, 5+5 Year SLA.">
   <meta name="keywords" content="Akshiva Energy, NirAgni 15, Immersion Cooled Battery India, Hospital Battery Backup Hyderabad, Clinical BESS Telangana, 15.36 kWh LiFePO4 BESS, Pathology Lab UPS Battery, Blood Bank Backup Power, Zero AC Lithium Battery">
   <meta name="robots" content="index, follow">
@@ -13,7 +13,7 @@
   <!-- Open Graph / WhatsApp / LinkedIn Preview -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://akshivagroup.com/">
-  <meta property="og:title" content="Akshiva Energy — NirAgni 15 Immersion-Cooled Clinical BESS">
+  <meta property="og:title" content="Akshiva Energy — NirAgni 15 | The World’s First AI-Embedded Clinical Battery Pack">
   <meta property="og:description" content="15.36 kWh / 51.2 V DC dielectric immersion-cooled clinical battery backup for hospitals, labs, ICUs & blood banks. Zero room AC, ΔT ≤ 2 °C, 5+5 Year SLA. 2026 Early-Bird: ₹4,95,000 + GST.">
   <meta property="og:image" content="https://akshivagroup.com/assets/og-preview.jpg">
   <meta name="twitter:card" content="summary_large_image">
@@ -131,9 +131,39 @@
 
     /* Hero */
     .hero {
-      background: linear-gradient(155deg, var(--navy-deep) 0%, var(--navy) 58%, #153352 100%);
+      background:
+        linear-gradient(90deg, rgba(6, 13, 24, 0.96) 0%, rgba(6, 13, 24, 0.88) 46%, rgba(6, 13, 24, 0.22) 72%, rgba(6, 13, 24, 0.05) 100%),
+        url('assets/niragni15-hero-16x9.jpg') right center / cover no-repeat,
+        #060d18;
       color: var(--white);
-      padding: 56px 0 64px;
+      padding: 64px 0 72px;
+      min-height: 600px;
+      display: flex;
+      align-items: center;
+    }
+    .hero-subline {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: #38bdf8;
+      letter-spacing: 0.2px;
+      margin-bottom: 16px;
+    }
+    .hero-mobile-visual { display: none; }
+    @media (max-width: 900px) {
+      .hero {
+        background: linear-gradient(165deg, #060d18 0%, #0b192c 100%);
+        min-height: auto;
+        padding: 40px 0 48px;
+      }
+      .hero-mobile-visual {
+        display: block;
+        margin-top: 24px;
+        border-radius: 14px;
+        overflow: hidden;
+        border: 1px solid rgba(56, 189, 248, 0.28);
+        box-shadow: 0 20px 44px rgba(0,0,0,0.5);
+      }
+      .hero-mobile-visual img { width: 100%; height: auto; display: block; }
     }
     .hero-grid {
       display: grid;
@@ -371,13 +401,14 @@
   <section class="hero">
     <div class="container hero-grid">
       <div>
-        <div class="kicker">DISASTER ALERT · 02:14 AM GRID FAILURE &amp; 45 °C SUMMER PEAKS</div>
-        <h1>When Grid &amp; DG Fail, <span>NirAgni 15</span> Holds the Line.</h1>
+        <div class="kicker">AKSHIVA ENERGY · NIRAGNI 15 CLINICAL BESS</div>
+        <h1>The World’s First <span>AI-Embedded</span> Clinical Battery Pack.</h1>
+        <div class="hero-subline">Self-Monitoring. Self-Healing. Zero Fire.</div>
         <p class="hero-lead">
-          India’s compact, dielectric immersion-cooled <strong>15.36 kWh / 51.2 V DC</strong> Clinical Battery Energy Storage System engineered for unconditioned hospital utility rooms — non-flammable K-class ester oil, zero room AC required, silent ≤ 42 / 52 dBA operation, and zero-drain dry-top serviceability.
+          Dielectric immersion-cooled <strong>15.36 kWh / 51.2 V DC</strong> Clinical BESS with <strong>BMS v3.0 AI-Plug</strong> — CRC-16 verified predictive diagnostics, 75 A ICU power floor, 30 s auto fail-open recovery, non-flammable K-class ester cooling, and zero room AC required.
         </p>
         <div class="hero-ctas">
-          <a class="btn btn-teal" href="assets/Akshiva_NirAgni_15_Hospital_Dossier_15Pages.pdf" download>Download 15-Page Dossier (PDF)</a>
+          <a class="btn btn-teal" href="assets/Akshiva_Energy_NirAgni_15_Hospital_Dossier_16Pages.pdf" download>Download 16-Page Dossier (PDF)</a>
           <a class="btn btn-amber" href="https://wa.me/919848987822?text=Hi%20Akshiva%20Energy%2C%20I%20would%20like%20details%20on%20NirAgni%2015%20Clinical%20BESS." target="_blank" rel="noopener">WhatsApp Engineering Desk</a>
           <a class="btn btn-outline" href="#offer">View 2026 Early-Bird Offer</a>
         </div>
@@ -390,8 +421,8 @@
           <div class="hk"><div class="v">5+5 Yr SLA</div><div class="l">Witnessed 5-Point SAT</div></div>
         </div>
       </div>
-      <div class="hero-card">
-        <img src="assets/niragni15-hero.png" alt="Akshiva Energy NirAgni 15 Immersion-Cooled Clinical BESS Cabinet">
+      <div class="hero-mobile-visual">
+        <img src="assets/niragni15-hero-16x9.jpg" alt="Akshiva Energy NirAgni 15 AI-Embedded Immersion-Cooled Clinical Battery Pack with AI-Plug">
       </div>
     </div>
   </section>
@@ -604,6 +635,27 @@
   </section>
 
   <!-- 2026 Single-Unit Offer -->
+  <!-- 15 AI-Plug & Technical FAQs -->
+  <section id="faq" style="background:#f8fafc;border-top:1px solid #e2e8f0;border-bottom:1px solid #e2e8f0;">
+    <div class="container">
+      <div class="sec-kicker">Smart AI-Plug &amp; Engineering FAQ · 15 Direct Answers</div>
+      <h2 class="sec-title">Every Question Hospital MDs &amp; Biomedical Engineers Ask First</h2>
+      <p class="sec-sub">Starting with our hardware-locked BMS v3.0 AI-Plug architecture and moving step-by-step through K-class immersion cooling, clinical runtime, UPS compatibility, and zero-drain servicing.</p>
+      <style>
+        .faq-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(320px, 1fr)); gap:14px; margin-top:24px; }
+        .faq-item { background:#ffffff; border:1px solid #cbd5e1; border-left:4px solid #0d9488; border-radius:10px; padding:14px 16px; box-shadow:0 2px 8px rgba(15,23,42,0.04); }
+        .faq-item summary { font-weight:700; color:#0f223a; cursor:pointer; font-size:0.95rem; line-height:1.35; list-style:none; }
+        .faq-item summary::-webkit-details-marker { display:none; }
+        .faq-tag { display:inline-block; background:#f0fdfa; color:#0d9488; border:1px solid #99f6e4; border-radius:4px; padding:2px 7px; font-size:0.7rem; font-weight:800; margin-right:8px; vertical-align:middle; }
+        .faq-item p { margin:10px 0 0; font-size:0.88rem; color:#334155; line-height:1.55; }
+      </style>
+      <div class="faq-grid">
+        <details class="faq-item" open><summary><span class="faq-tag">AI-PLUG · Q01</span> Can the AI-Plug ever shut down ICU power or override BMS safety?</summary><p>No. The BMS v3.0 firewall is hardware-locked: AI can only tighten limits or pre-cool early—never open FETs, widen safety limits, or drop clinical discharge below the 75 A ICU floor.</p></details><details class="faq-item" open><summary><span class="faq-tag">AI-PLUG · Q02</span> What happens if the AI-Plug crashes, loses power, or is unplugged?</summary><p>Every advisory carries a ≤30 s TTL timer. If the AI-Plug goes silent or is removed, the pack auto fails open in ≤30 s to the deterministic BMS with zero power interruption.</p></details><details class="faq-item" open><summary><span class="faq-tag">AI-PLUG · Q03</span> What makes NirAgni 15 'Self-Monitoring' and 'Self-Healing'?</summary><p>It tracks per-cell voltage, 30 A live DCIR, and thermal rise; auto-corrects SOC drift via 12-point Idle OCV + 3.60 V top anchor; pre-cools before hotspots form; and actively balances cells (12/8 mV).</p></details><details class="faq-item"><summary><span class="faq-tag">AI-PLUG · Q04</span> Does the AI-Plug require hospital Wi-Fi, cloud servers, or internet?</summary><p>No. All monitoring and advisory logic runs 100% locally over CRC-16 + anti-replay CAN 2.0B (0x351–0x371) and RS485 Modbus (0x0000–0x0024). Optional 4G M2M has a physical air-gap switch.</p></details><details class="faq-item"><summary><span class="faq-tag">AI-PLUG · Q05</span> Can a hacked or corrupted packet fool the BMS through the AI-Plug?</summary><p>No. Every advisory frame is gated by CRC-16/CCITT, strictly increasing anti-replay sequence numbers, and hard firmware clamps—malformed or replayed frames are silently dropped.</p></details><details class="faq-item"><summary><span class="faq-tag">AI-PLUG · Q06</span> Does an AI anomaly warning trigger false ICU alarm bells?</summary><p>No. WARN_AI_ANOMALY (≥70%) routes strictly to maintenance telemetry (CAN 0x371 / Modbus 0x0023) and never trips the clinical dry_contact_alarm relay.</p></details><details class="faq-item"><summary><span class="faq-tag">AI-PLUG · Q07</span> How does the AI-Plug predict battery aging before an outage?</summary><p>Dynamic SOH combines Equivalent Full Cycle (EFC) throughput with live pack DCIR measured on ≥30 A load steps (4.0 mΩ BOL), flagging WARN_SOH_LOW ≤ 80% weeks ahead for planned service.</p></details><details class="faq-item"><summary><span class="faq-tag">THERMAL · Q08</span> Why K-class dielectric ester immersion instead of air-cooled lithium?</summary><p>Direct immersion in non-flammable biodegradable ester (>300 °C fire point) holds uniform ΔT ≤ 2.0 °C across all 16 cells vs. 8–14 °C hotspots in air-cooled racks, preventing thermal runaway.</p></details><details class="faq-item"><summary><span class="faq-tag">THERMAL · Q09</span> Does NirAgni 15 require a dedicated 24/7 split AC in the battery room?</summary><p>No (₹0 room AC). Three-stage silent immersion cooling (35/38/48/55 °C stages) is engineered for unconditioned 45–55 °C Indian utility rooms, with uninterrupted discharge up to 62 °C.</p></details><details class="faq-item"><summary><span class="faq-tag">SAFETY · Q10</span> Is it quiet and fume-free enough to sit near clinical wards?</summary><p>Yes. Acoustic output is ≤42 dBA (pump) and ≤52 dBA (full fan ramp) at 1 m, with zero hydrogen, zero acid mist, and zero halogens/PCBs (OECD 301B biodegradable oil).</p></details><details class="faq-item"><summary><span class="faq-tag">SAFETY · Q11</span> What happens if the circulation pump stalls during a blackout?</summary><p>BMS v3.0 detects tach loss immediately, enforces a safe 75 A derated clinical floor so ICU loads stay alive, and latches thermal protection only if temperatures reach ≥55 °C.</p></details><details class="faq-item"><summary><span class="faq-tag">CLINICAL · Q12</span> What is the verified usable backup runtime for Labs, ICU & Blood Banks?</summary><p>At ~11.30 kWh Net-AC (15.36 kWh × 80% DoD × 92% eff.): Pathology 4.4–5.0 hrs (2.2–2.5 kW), 4-Bed ICU 6.1–6.9 hrs (1.6–1.8 kW), Blood Bank 9.2–11.0 hrs (1.0–1.2 kW).</p></details><details class="faq-item"><summary><span class="faq-tag">CLINICAL · Q13</span> Does NirAgni 15 work with our existing hospital online UPS or inverter?</summary><p>Yes. It connects directly to standard 51.2 V DC buses (70 mm² Cu cables included) with CAN/RS485 comms; 0 ms / <10 ms switchover is governed by your paired online UPS/inverter.</p></details><details class="faq-item"><summary><span class="faq-tag">SERVICE · Q14</span> How fast is servicing—do you have to drain dielectric oil on-site?</summary><p>Zero oil drain required. The IP65/IP67 welded tank (0.3 bar Viton leak-tested) uses a dry-top service bay so BMS, AI-Plug, or contactor modules swap cleanly in <45 minutes.</p></details><details class="faq-item"><summary><span class="faq-tag">SLA · Q15</span> What warranty, commissioning proof, and expansion path are included?</summary><p>Every cabinet ships with a serial-locked 5-Point Witnessed SAT, 5+5 Year SLA (Yrs 1–5 100%, Yrs 6–10 pro-rata), open schematics, and parallel expansion up to 4 units (61.4 kWh).</p></details>
+      </div>
+    </div>
+  </section>
+  <!-- /15 AI-Plug & Technical FAQs -->
+
   <section id="offer">
     <div class="container">
       <div class="sec-kicker">2026 Year-End Single-Unit Offer · Valid Till 31 December 2026</div>
@@ -620,7 +672,7 @@
           </p>
           <div style="display:flex; flex-wrap:wrap; gap:12px;">
             <a class="btn btn-amber" href="https://wa.me/919848987822?text=Hi%20Akshiva%20Energy%2C%20please%20share%20a%20formal%20quotation%20for%20NirAgni%2015%20Early-Bird%20(%E2%82%B94%2C95%2C000%20%2B%20GST)." target="_blank" rel="noopener">Request Formal Quotation</a>
-            <a class="btn btn-outline" href="assets/Akshiva_NirAgni_15_Hospital_Dossier_15Pages.pdf" download>Download 15-Page Dossier PDF</a>
+            <a class="btn btn-outline" href="assets/Akshiva_Energy_NirAgni_15_Hospital_Dossier_16Pages.pdf" download>Download 16-Page Dossier PDF</a>
             <a class="btn btn-outline" href="assets/Akshiva_NirAgni_15_Engineering_Addendum_AnnexureB.pdf" download>Engineering Addendum (1-Page PDF)</a>
           </div>
         </div>

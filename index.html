@@ -693,11 +693,11 @@
           <tbody>
             <tr><td><strong>Pack Topology &amp; Voltage</strong></td><td>16S1P LiFePO₄ · 51.2 V DC Nom (44.8–57.6 V) · 15.36 kWh</td><td>144S LiFePO₄ (9 × 16S Modules) · 460.8 V Nom / 525.6 V Max / 360.0 V Cutoff</td></tr>
             <tr><td><strong>Continuous &amp; Surge Current</strong></td><td>150 A (7.5 kW) cont. · 250 A (≤10 s) / 300 A (≤3 s) surge</td><td>190 A cont. discharge (100 A charge) · I²t 250 A / 5 s surge · 300 A 0 ms SCP</td></tr>
-            <tr><td><strong>BMS Hardware &amp; Firmware</strong></td><td>Dry-Top Smart BMS v3.0 + Hardware-Locked AI-Plug (≤30 s fail-open)</td><td>Master BMS BMU vF2.1.0 (ARM Cortex) · Strict ANSI C99 vF2.1.6 (<code>0x0216</code>)</td></tr>
+            <tr><td><strong>BMS Hardware &amp; Firmware</strong></td><td>Dry-Top Smart BMS v3.0 + Hardware-Locked AI-Plug (≤30 s fail-open)</td><td>Master BMS BMU vF2.1.0 (ARM Cortex) · Strict ANSI C99 vF2.1.6 (`0x0216`)</td></tr>
             <tr><td><strong>Thermal &amp; Sensing Array</strong></td><td>K-Class synthetic ester immersion · ΔT ≤ 2 °C · 3-stage silent (≤42/52 dBA)</td><td>Dielectric immersion + 54 NTC probes (6/module, -40 to +125 °C plausibility)</td></tr>
             <tr><td><strong>Balancing &amp; Redundancy</strong></td><td>2.0 A active balancing (≤15 mV) · 75 A ICU power floor</td><td>2.0 A inductive (&gt;92% eff.) · 9-Slave Bidirectional Closed-Ring DIR0/DIR1 failover</td></tr>
             <tr><td><strong>Aux Power &amp; Standby Drain</strong></td><td>Isolated dry-top deck (&lt;45 min swap, zero oil drain)</td><td>Dual-Rail OR-ing: 24.5 V AC SMPS (0 mA pack drain) / 23.0 V DC-DC (0 ms failover)</td></tr>
-            <tr><td><strong>Comms &amp; Local Host</strong></td><td>CAN 2.0B / RS485 + Outbound TLS 4G M2M (physical HW air-gap)</td><td>CAN 2.0B 500 kbps (0x351–0x373) · RS485 Modbus RTU · ESP32-S3 <code>http://bms.local</code></td></tr>
+            <tr><td><strong>Comms &amp; Local Host</strong></td><td>CAN 2.0B / RS485 + Outbound TLS 4G M2M (physical HW air-gap)</td><td>CAN 2.0B 500 kbps (0x351–0x373) · RS485 Modbus RTU · ESP32-S3 `http://bms.local`</td></tr>
             <tr class="hl"><td><strong>Ideal Facility Fit</strong></td><td>Pathology Labs, 4-Bed ICUs, Blood Banks, 10–30 Bed Nursing Homes</td><td>Multi-Specialty Hospitals, 60 kVA 3-Phase UPS, Imaging/OT Wings &amp; Commercial ESS</td></tr>
           </tbody>
         </table>
@@ -1050,7 +1050,7 @@
             <tr><td><strong>BDU Pre-Charge &amp; IMD</strong></td><td>50 Ω power resistor · MAIN+ closes only when V<sub>bus</sub> ≥ 95% V<sub>pack</sub> (≤ 3.0 s)</td><td>Mandatory 10 s thermal cool-down (including from boot) · IMD ≥ 500 Ω/V · HVIL loop</td></tr>
             <tr><td><strong>Dual-Rail AC/BATT OR-ing</strong></td><td>24.5 V Industrial AC SMPS (Primary) / 23.0 V HV-LV DC-DC (Backup)</td><td>0 mA battery drain on AC · 0 ms failover · Battery gating: 4G 30 s/hr, Wi-Fi 20 min, HMI 2 min</td></tr>
             <tr><td><strong>Hard UVP &amp; Auto-Sleep</strong></td><td>Hard UVP emergency kill at ≤ 2450 mV/cell · Auto-sleep after 5 min idle (&lt;0.5 A)</td><td>Single-shot AFE shutdown ping; dual-direction DIR0+DIR1 wake with 1 s settle grace</td></tr>
-            <tr><td><strong>CAN 2.0B &amp; Modbus RTU</strong></td><td>CAN 2.0B 500 kbps (IDs <code>0x351–0x373</code>) · RS485 Modbus RTU 115200 8N1</td><td>ESP32-S3 Gateway (<code>http://bms.local</code>): 144 cells (<code>0x0100</code>), 54 NTCs (<code>0x0240</code>), PIN-gated config (<code>0x0300</code>)</td></tr>
+            <tr><td><strong>CAN 2.0B &amp; Modbus RTU</strong></td><td>CAN 2.0B 500 kbps (IDs <code>0x351–0x373</code>) · RS485 Modbus RTU 115200 8N1</td><td>ESP32-S3 Gateway (`http://bms.local`): 144 cells (`0x0100`), 54 NTCs (`0x0240`), PIN-gated config (`0x0300`)</td></tr>
           </tbody>
         </table>
       </div>
